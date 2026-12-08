@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="JsonSApp.LessonEditPage"
+             Title="Заняття">
+    <ScrollView>
+        <VerticalStackLayout Padding="16" Spacing="8">
+            <Label Text="День тижня:" />
+            <Entry x:Name="dayEntry" />
+            <Label Text="Час (формат ГГ:хх, наприклад 08:30):" />
+            <Entry x:Name="timeEntry" />
+            <Label Text="Предмет:" />
+            <Entry x:Name="subjectEntry" />
+            <Label Text="Тип заняття:" />
+            <Entry x:Name="typeEntry" />
+            <Label Text="Викладач:" />
+            <Entry x:Name="teacherEntry" />
+            <Label Text="Аудиторія:" />
+            <Entry x:Name="roomEntry" />
+            <Label Text="Група:" />
+            <Entry x:Name="groupEntry" />
+            <Label Text="Тиждень:" />
+            <Entry x:Name="weekEntry" />
+            <Label Text="Примітка:" />
+            <Entry x:Name="noteEntry" />
+            <HorizontalStackLayout Spacing="10">
+                <Button Text="Зберегти" Clicked="OnSaveClicked" />
+                <Button Text="Скасувати" Clicked="OnCancelClicked" />
+            </HorizontalStackLayout>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
